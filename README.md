@@ -1,12 +1,6 @@
-# Axiom Bee AI Inspection
+# Axiom Bee | AI-assisted inspection
 
-> How can AI accelerate industrial inspection without hiding uncertainty or removing human accountability?
-
-**Status:** Academic capstone prototype and publication-safe portfolio case study  
-**Product area:** AI-assisted industrial inspection  
-**Evidence type:** Implemented prototype behavior, prepared demo evidence, and proposed product metrics  
-**My role:** Product lead and primary builder — I owned the product vision, workflow design, implementation, and demo delivery for my final-year project  
-**Original project:** Final-year project; the implementation repository remains private while assets, model licensing, and Git history are reviewed
+I led and built this final-year prototype to help an operator trace a finding from a surface image to the inspection report. Each inspection keeps its source frame, detection overlay and evidence crops together. The case study covers the working prototype, the design decisions and the questions that still need field testing.
 
 ## Follow a completed inspection
 
