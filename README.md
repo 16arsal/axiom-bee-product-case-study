@@ -8,6 +8,12 @@
 **My role:** Product lead and primary builder — I owned the product vision, workflow design, implementation, and demo delivery for my final-year project  
 **Original project:** Final-year project; the implementation repository remains private while assets, model licensing, and Git history are reviewed
 
+## Follow a completed inspection
+
+A phone camera captured a printed crack photograph. The detector drew three overlapping boxes on one visible feature. Follow the selected frame through the overlay and evidence crops to see what the four-page report recorded and what a reviewer still needs to judge.
+
+[View the inspection walkthrough](https://16arsal.github.io/axiom-bee-product-case-study/) · [Read the report](docs/inspection-report.pdf)
+
 ## Executive summary
 
 - **Problem:** Industrial surface inspections create evidence across images, videos, operator observations, and reports. A detection model alone does not give a reviewer enough context to understand what happened, judge uncertainty, or trace a conclusion back to its source.
@@ -165,4 +171,4 @@ The implementation combines FastAPI, Jinja templates, a Gradio workspace, OpenCV
 
 ## Publication and attribution note
 
-This repository contains only a sanitized product case study based on my final-year project. I was the product lead and primary builder, owning the product vision, workflow design, implementation, and demo delivery. The private implementation repository and its historical contents are intentionally not exposed; any third-party assets, model weights, datasets, or collaborator-owned material remain excluded unless their publication rights are separately verified.
+This repository includes a case study and one approved demonstration from my final-year project. I was the product lead and primary builder, owning the product vision, workflow design, implementation, and demo delivery. The private implementation repository and its historical contents are intentionally not exposed; any third-party assets, model weights, datasets, or collaborator-owned material remain excluded unless their publication rights are separately verified.
